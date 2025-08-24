@@ -1,4 +1,4 @@
-const initialCounters = [
+const initialStates = [
   {
     id: 1,
     value: 0,
@@ -9,4 +9,4 @@ const initialCounters = [
   },
 ];
 
-export default initialCounters;
+export default initialStates;
