@@ -1,6 +1,7 @@
 import React from "react";
 import { useDispatch, useSelector } from "react-redux";
 import Counter from "./components/Counter";
+import Posts from "./components/Posts";
 import Stats from "./components/Stats";
 import { decrement, increment } from "./features/counters/countersSlice";
 
@@ -32,6 +33,7 @@ const App = () => {
           />
         ))}
         <Stats totalCount={totalCount} />
+        <Posts />
       </div>
     </div>
   );
